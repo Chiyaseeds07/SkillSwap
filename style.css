@@ -1,0 +1,621 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f5ff;
+    color: #29213d;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+header h2 {
+    color: #7546d8;
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #393047;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #7546d8;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.tagline {
+    color: #e76b78;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #7546d8;
+}
+
+.description {
+    max-width: 550px;
+    margin: 25px 0;
+    line-height: 1.7;
+    color: #716980;
+}
+
+button {
+    background: #7546d8;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5930b4;
+}
+
+
+/* EXPLORE SKILLS PAGE */
+
+.skills-section {
+    padding: 60px 8%;
+}
+
+.skills-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.skills-heading h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.skills-heading h1 span {
+    color: #7546d8;
+}
+
+.skills-heading > p:last-child {
+    color: #716980;
+    margin-top: 12px;
+}
+
+/* SEARCH BAR */
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 35px auto 50px;
+    max-width: 600px;
+}
+
+.search-container input {
+    flex: 1;
+    padding: 15px 20px;
+    border: 1px solid #ddd4f0;
+    border-radius: 30px;
+    outline: none;
+    font-size: 15px;
+}
+
+.search-container input:focus {
+    border-color: #7546d8;
+}
+
+.search-container button {
+    border-radius: 30px;
+}
+
+/* SKILL CARDS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.skill-card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #eee7fa;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(70, 40, 120, 0.12);
+}
+
+.skill-card h2 {
+    color: #7546d8;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: #716980;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.skill-card span {
+    display: inline-block;
+    background: #f0eaff;
+    color: #7546d8;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-heading h1 {
+        font-size: 36px;
+    }
+
+    .search-container {
+        flex-direction: column;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+}
+
+/* =================================
+   SKILLSWAP REGISTRATION PAGE
+================================= */
+
+.signup-background {
+    min-height: 100vh;
+    padding: 65px 5%;
+    background-color: #FFE89A;
+    background-image:
+        radial-gradient(circle at 12% 18%, #fff1b8 0 90px, transparent 92px),
+        radial-gradient(circle at 90% 75%, #fff1b8 0 130px, transparent 132px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup-panel {
+    width: 100%;
+    max-width: 1120px;
+    background: #fff;
+    border: 1px solid #eadde3;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 18px 55px rgba(73, 48, 79, 0.10);
+}
+
+/* Navigation */
+
+.signup-nav {
+    min-height: 76px;
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f0edf0;
+    gap: 20px;
+}
+
+.signup-logo,
+.footer-brand a {
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: 28px;
+    color: #49304F;
+    text-decoration: none;
+}
+
+.signup-logo span,
+.footer-brand a span {
+    color: #AD668D;
+}
+
+.signup-nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.signup-nav-links a,
+.nav-login {
+    color: #655968;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.signup-nav-links a:hover,
+.nav-login:hover {
+    color: #AD668D;
+}
+
+.nav-login {
+    border: 1px solid #e9dfe8;
+    padding: 11px 22px;
+    border-radius: 25px;
+}
+
+/* Main two-column area */
+
+.signup-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 510px;
+}
+
+/* Left illustration section */
+
+.signup-art {
+    position: relative;
+    overflow: hidden;
+    background: #F2B6C6;
+    padding: 65px 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    isolation: isolate;
+}
+
+.art-blob {
+    position: absolute;
+    width: 440px;
+    height: 440px;
+    background: #F8D0D9;
+    border-radius: 42% 58% 61% 39% / 43% 39% 61% 57%;
+    top: 115px;
+    left: -145px;
+    z-index: -1;
+    transform: rotate(-20deg);
+}
+
+.art-heading {
+    position: relative;
+    z-index: 1;
+}
+
+.art-eyebrow,
+.form-eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #81566D;
+    margin-bottom: 22px;
+}
+
+.art-heading h1 {
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: clamp(38px, 4vw, 53px);
+    line-height: 1.13;
+    font-weight: 400;
+    color: #49304F;
+}
+
+.art-heading h1 span {
+    color: #AD668D;
+    font-style: italic;
+}
+
+.art-heading > p:last-child {
+    max-width: 280px;
+    margin-top: 20px;
+    line-height: 1.8;
+    color: #70576B;
+    font-size: 14px;
+}
+
+/* Decorative illustration */
+
+.art-illustration {
+    position: absolute;
+    right: 30px;
+    bottom: 60px;
+    width: 190px;
+    height: 180px;
+}
+
+.art-circle {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: #FFE89A;
+    bottom: 0;
+    right: 5px;
+}
+
+.art-sparkle,
+.art-book,
+.art-flower {
+    position: absolute;
+    color: #49304F;
+    z-index: 2;
+}
+
+.sparkle-one {
+    top: 0;
+    left: 15px;
+    font-size: 35px;
+}
+
+.sparkle-two {
+    top: 30px;
+    right: 0;
+    font-size: 25px;
+}
+
+.art-book {
+    bottom: 40px;
+    left: 15px;
+    font-size: 65px;
+    transform: rotate(-15deg);
+}
+
+.art-flower {
+    bottom: 10px;
+    right: 0;
+    font-size: 55px;
+    color: #AD668D;
+}
+
+.art-caption {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #81566D;
+    position: relative;
+    z-index: 2;
+}
+
+.art-caption span {
+    margin-right: 12px;
+}
+
+/* Right registration form */
+
+.signup-form-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 55px 50px;
+    background: #fff;
+}
+
+.signup-form {
+    width: 100%;
+    max-width: 370px;
+}
+
+.form-eyebrow {
+    color: #AD668D;
+    margin-bottom: 15px;
+}
+
+.signup-form h2 {
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: #49304F;
+}
+
+.signup-form h2 span {
+    color: #AD668D;
+}
+
+.form-intro {
+    color: #938797;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 12px 0 30px;
+}
+
+.signup-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.signup-form label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #655968;
+    margin: 15px 0 8px;
+}
+
+.signup-form input {
+    width: 100%;
+    padding: 13px 3px;
+    border: none;
+    border-bottom: 1px solid #d9d0d9;
+    border-radius: 0;
+    outline: none;
+    font-size: 13px;
+    color: #49304F;
+    background: transparent;
+    transition: border-color 0.2s ease;
+}
+
+.signup-form input:focus {
+    border-bottom: 2px solid #AD668D;
+}
+
+.signup-form input::placeholder {
+    color: #c2b9c2;
+}
+
+.signup-button {
+    margin-top: 32px;
+    padding: 15px 22px;
+    border: none;
+    border-radius: 30px;
+    background: #F2B6C6;
+    color: #70465B;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.signup-button span {
+    margin-left: 8px;
+}
+
+.signup-button:hover {
+    background: #AD668D;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.signup-login {
+    text-align: center;
+    font-size: 12px;
+    color: #938797;
+    margin-top: 25px;
+}
+
+.signup-login a {
+    color: #AD668D;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.signup-terms {
+    text-align: center;
+    font-size: 10px;
+    line-height: 1.7;
+    color: #b0a7b0;
+    margin-top: 25px;
+}
+
+/* Footer */
+
+.signup-footer {
+    min-height: 115px;
+    padding: 25px 5%;
+    background: #f8f6f7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.footer-brand a {
+    font-size: 23px;
+}
+
+.footer-brand p {
+    font-size: 10px;
+    color: #938797;
+    margin-top: 5px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    font-size: 11px;
+    color: #655968;
+}
+
+.footer-note {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #AD668D;
+    font-weight: 700;
+}
+
+/* Responsive layout */
+
+@media (max-width: 800px) {
+    .signup-background {
+        padding: 20px;
+    }
+
+    .signup-content {
+        grid-template-columns: 1fr;
+    }
+
+    .signup-art {
+        min-height: 380px;
+        padding: 40px;
+    }
+
+    .signup-form-area {
+        padding: 45px 30px;
+    }
+
+    .signup-nav-links {
+        display: none;
+    }
+
+    .signup-footer {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 480px) {
+    .signup-background {
+        padding: 10px;
+    }
+
+    .signup-art {
+        min-height: 350px;
+        padding: 30px;
+    }
+
+    .art-illustration {
+        transform: scale(0.75);
+        transform-origin: bottom right;
+    }
+
+    .signup-form h2 {
+        font-size: 30px;
+    }
+
+    .signup-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

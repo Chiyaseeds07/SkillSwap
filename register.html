@@ -1,0 +1,154 @@
+{% extends "base.html" %}
+
+{% block title %}Join SkillSwap{% endblock %}
+
+{% block content %}
+
+<section class="signup-background">
+
+    <div class="signup-panel">
+
+        <!-- Panel navigation -->
+        <nav class="signup-nav">
+            <a href="/" class="signup-logo">SkillSwap<span>.</span></a>
+
+            <div class="signup-nav-links">
+                <a href="/">Home</a>
+                <a href="/about">Our Story</a>
+                <a href="/skills">Explore Skills</a>
+            </div>
+
+            <a href="/login" class="nav-login">Log in ↗</a>
+        </nav>
+
+        <!-- Registration content -->
+        <div class="signup-content">
+
+            <!-- Left illustration area -->
+            <div class="signup-art">
+
+                <div class="art-blob"></div>
+
+                <div class="art-heading">
+                    <p class="art-eyebrow">A LITTLE KNOWLEDGE GOES A LONG WAY</p>
+                    <h1>
+                        Big things<br>
+                        happen when<br>
+                        <span>we share.</span>
+                    </h1>
+                    <p>
+                        Everyone has something to teach.
+                        Everyone has something to learn.
+                    </p>
+                </div>
+
+                <div class="art-illustration">
+                    <div class="art-circle"></div>
+                    <span class="art-sparkle sparkle-one">✳</span>
+                    <span class="art-sparkle sparkle-two">✦</span>
+                    <span class="art-book">✎</span>
+                    <span class="art-flower">✿</span>
+                </div>
+
+                <div class="art-caption">
+                    <span>01</span>
+                    LEARN · SHARE · GROW
+                </div>
+
+            </div>
+
+            <!-- Right registration form -->
+            <div class="signup-form-area">
+
+                <div class="signup-form">
+
+                    <p class="form-eyebrow">YOUR JOURNEY STARTS HERE</p>
+
+                    <h2>Create an account<span>.</span></h2>
+                    
+                    {% if error_message %}
+                    <p class="error-message">{{ error_message }}</p>
+                    {% endif %}
+
+                    {% if success_message %}
+                    <p class="success-message">{{ success_message }}</p>
+                    {% endif %}
+                    <p class="form-intro">
+                        Meet curious minds and exchange skills
+                        with people who inspire you.
+                    </p>
+
+                    <form method="POST" action="/register">
+
+                        <label for="username">Your name</label>
+                        <input
+                            type="text"
+                            id="username"
+                            name="username"
+                            placeholder="e.g. Alex Morgan"
+                            required
+                        >
+
+                        <label for="email">Email address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            required
+                        >
+
+                        <label for="password">Create password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="At least 8 characters"
+                            required
+                        >
+
+                        <button type="submit" class="signup-button">
+                            Create my account <span>→</span>
+                        </button>
+
+                    </form>
+
+                    <p class="signup-login">
+                        Already a member?
+                        <a href="/login">Log in</a>
+                    </p>
+
+                    <p class="signup-terms">
+                        By joining, you agree to our Terms of Service
+                        and Privacy Policy.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Panel footer -->
+        <footer class="signup-footer">
+
+            <div class="footer-brand">
+                <a href="/">SkillSwap<span>.</span></a>
+                <p>Learn something. Teach something. Connect.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="/about">About</a>
+                <a href="/skills">Explore</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <p class="footer-note">MADE FOR CURIOUS MINDS ✳</p>
+
+        </footer>
+
+    </div>
+
+</section>
+
+{% endblock %}

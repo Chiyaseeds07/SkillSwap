@@ -1,0 +1,59 @@
+
+{% extends "base.html" %}
+
+{% block title %}Explore Skills | SkillSwap{% endblock %}
+
+{% block content %}
+
+<section class="skills-section">
+
+    <div class="skills-heading">
+        <p class="tagline">DISCOVER SOMETHING NEW</p>
+        <h1>Explore <span>Skills.</span></h1>
+        <p>Find something you want to learn or someone you can learn from.</p>
+    </div>
+
+
+<div class="search-container">
+    <input
+        type="text"
+        id="skillSearch"
+        placeholder="Search for a skill...">
+
+    <button onclick="searchSkills()">Search</button>
+</div>
+
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h2>Python Programming</h2>
+            <p>Learn programming and build useful applications.</p>
+            <span>Technology</span>
+        </div>
+
+        <div class="skill-card">
+            <h2>Graphic Design</h2>
+            <p>Explore creativity through digital design.</p>
+            <span>Design</span>
+        </div>
+
+        <div class="skill-card">
+            <h2>Photography</h2>
+            <p>Learn to capture moments and tell stories.</p>
+            <span>Creative Arts</span>
+        </div>
+
+        <div class="skill-card">
+            <h2>Public Speaking</h2>
+            <p>Build confidence and communication skills.</p>
+            <span>Communication</span>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+{% endblock %}

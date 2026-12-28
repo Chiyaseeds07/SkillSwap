@@ -1,0 +1,62 @@
+
+{% extends "base.html" %}
+
+{% block title %}My Dashboard | SkillSwap{% endblock %}
+
+{% block content %}
+
+<section class="dashboard-page">
+
+    <nav class="dashboard-nav">
+        <a href="/" class="signup-logo">SkillSwap<span>.</span></a>
+
+        <div class="dashboard-nav-links">
+            <a href="/">Home</a>
+            <a href="/skills">Explore Skills</a>
+            <a href="/logout">Log out ↗</a>
+        </div>
+    </nav>
+
+    <main class="dashboard-content">
+
+        <div class="dashboard-welcome">
+            <p class="form-eyebrow">YOUR PERSONAL SPACE</p>
+
+            <h1>Welcome back, {{ username }}<span>.</span></h1>
+
+            <p>
+                Ready to learn something new or share
+                something you're passionate about?
+            </p>
+        </div>
+
+        <div class="dashboard-grid">
+
+            <div class="dashboard-card">
+                <span class="dashboard-icon">✦</span>
+                <h2>Explore skills</h2>
+                <p>Discover new things to learn from others.</p>
+                <a href="/skills">Explore now →</a>
+            </div>
+
+            <div class="dashboard-card">
+                <span class="dashboard-icon">✎</span>
+                <h2>Share your skills</h2>
+                <p>Teach others something you know.</p>
+                <a href="#">Coming soon →</a>
+            </div>
+
+            <div class="dashboard-card">
+                <span class="dashboard-icon">♡</span>
+                <h2>My learning journey</h2>
+                <p>Keep track of your personal growth.</p>
+                <a href="#">Coming soon →</a>
+            </div>
+
+        </div>
+
+    </main>
+
+</section>
+
+{% endblock %}

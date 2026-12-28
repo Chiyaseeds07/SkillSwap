@@ -1,0 +1,134 @@
+{% extends "base.html" %}
+
+{% block title %}Log in | SkillSwap{% endblock %}
+
+{% block content %}
+
+<section class="signup-background">
+
+    <div class="signup-panel">
+
+        <nav class="signup-nav">
+            <a href="/" class="signup-logo">SkillSwap<span>.</span></a>
+
+            <div class="signup-nav-links">
+                <a href="/">Home</a>
+                <a href="/about">Our Story</a>
+                <a href="/skills">Explore Skills</a>
+            </div>
+
+            <a href="/register" class="nav-login">Sign up ↗</a>
+        </nav>
+
+        <div class="signup-content">
+
+            <div class="signup-art">
+
+                <div class="art-blob"></div>
+
+                <div class="art-heading">
+                    <p class="art-eyebrow">WELCOME BACK</p>
+
+                    <h1>
+                        Your next<br>
+                        big thing<br>
+                        <span>starts here.</span>
+                    </h1>
+
+                    <p>
+                        Pick up where you left off.
+                        There's always something new to learn.
+                    </p>
+                </div>
+
+                <div class="art-illustration">
+                    <div class="art-circle"></div>
+                    <span class="art-sparkle sparkle-one">✳</span>
+                    <span class="art-sparkle sparkle-two">✦</span>
+                    <span class="art-book">✎</span>
+                    <span class="art-flower">✿</span>
+                </div>
+
+                <div class="art-caption">
+                    <span>02</span>
+                    LEARN · SHARE · GROW
+                </div>
+
+            </div>
+
+            <div class="signup-form-area">
+
+                <div class="signup-form">
+
+                    <p class="form-eyebrow">YOUR COMMUNITY AWAITS</p>
+
+                    <h2>Welcome back<span>.</span></h2>
+
+                    <p class="form-intro">
+                        Log in to continue learning,
+                        sharing and connecting.
+                    </p>
+
+                    {% if error_message %}
+                        <p class="error-message">{{ error_message }}</p>
+                    {% endif %}
+
+                    <form method="POST" action="/login">
+
+                        <label for="email">Email address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            required
+                        >
+
+                        <label for="password">Password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+
+                        <button type="submit" class="signup-button">
+                            Log in <span>→</span>
+                        </button>
+
+                    </form>
+
+                    <p class="signup-login">
+                        New to SkillSwap?
+                        <a href="/register">Create an account</a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer class="signup-footer">
+
+            <div class="footer-brand">
+                <a href="/">SkillSwap<span>.</span></a>
+                <p>Learn something. Teach something. Connect.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="/about">About</a>
+                <a href="/skills">Explore</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <p class="footer-note">MADE FOR CURIOUS MINDS ✳</p>
+
+        </footer>
+
+    </div>
+
+</section>
+
+{% endblock %}
